@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Secondary School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <h1>Atlas Secondary School</h1>
+      <ul>
+        <li><a href="#about">Kuhusu</a></li>
+        <li><a href="#results">Matokeo</a></li>
+        <li><a href="#attendance">Mahudhurio</a></li>
+        <li><a href="#registration">Usajili</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <p class="tagline">Elimu Bora, Nidhamu Imara, Mafanikio ya Kudumu</p>
+      <h2>Karibu Atlas Secondary School</h2>
+      <p>
+        Tovuti rasmi ya shule kwa taarifa, matokeo ya wanafunzi, takwimu za mahudhurio,
+        na usajili wa walimu pamoja na wanafunzi.
+      </p>
+      <a class="btn" href="#registration">Anza Usajili</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card-section">
+      <h3>Kuhusu Shule</h3>
+      <p>
+        Atlas Secondary School ni shule inayolenga kuinua kiwango cha elimu kupitia
+        walimu wenye weledi, mazingira salama ya kujifunzia, na matumizi ya teknolojia.
+      </p>
+    </section>
+
+    <section id="results" class="card-section">
+      <h3>Sehemu ya Matokeo</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Jina la Mwanafunzi</th>
+              <th>Kidato</th>
+              <th>Muhula</th>
+              <th>Wastani (%)</th>
+              <th>Daraja</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Asha Mussa</td>
+              <td>Kidato cha 2</td>
+              <td>Muhula wa 1</td>
+              <td>84</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>Baraka Juma</td>
+              <td>Kidato cha 3</td>
+              <td>Muhula wa 1</td>
+              <td>72</td>
+              <td>B</td>
+            </tr>
+            <tr>
+              <td>Neema John</td>
+              <td>Kidato cha 4</td>
+              <td>Muhula wa 1</td>
+              <td>67</td>
+              <td>C</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="attendance" class="card-section">
+      <h3>Sehemu ya Mahudhurio</h3>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <h4>Wanafunzi Waliopo Leo</h4>
+          <p class="number">612</p>
+          <span>Asilimia 94 ya mahudhurio</span>
+        </article>
+        <article class="stat-card">
+          <h4>Wanafunzi Waliokosekana</h4>
+          <p class="number">39</p>
+          <span>Sababu: ugonjwa, ruhusa, safari</span>
+        </article>
+        <article class="stat-card">
+          <h4>Walimu Waliopo</h4>
+          <p class="number">48</p>
+          <span>Asilimia 96 ya mahudhurio</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="registration" class="card-section">
+      <h3>Usajili</h3>
+      <div class="forms-grid">
+        <form class="form-box">
+          <h4>Fomu ya Usajili wa Mwanafunzi</h4>
+          <label>Jina Kamili
+            <input type="text" placeholder="Andika jina kamili" required />
+          </label>
+          <label>Jinsia
+            <select required>
+              <option value="">Chagua</option>
+              <option>Me</option>
+              <option>Ke</option>
+            </select>
+          </label>
+          <label>Kidato
+            <select required>
+              <option value="">Chagua Kidato</option>
+              <option>Kidato cha 1</option>
+              <option>Kidato cha 2</option>
+              <option>Kidato cha 3</option>
+              <option>Kidato cha 4</option>
+            </select>
+          </label>
+          <label>Namba ya Mzazi/Mlezi
+            <input type="tel" placeholder="07XXXXXXXX" required />
+          </label>
+          <button type="submit">Sajili Mwanafunzi</button>
+        </form>
+
+        <form class="form-box">
+          <h4>Fomu ya Usajili wa Mwalimu</h4>
+          <label>Jina Kamili
+            <input type="text" placeholder="Andika jina kamili" required />
+          </label>
+          <label>Somo Analofundisha
+            <input type="text" placeholder="Mfano: Hisabati" required />
+          </label>
+          <label>Namba ya Simu
+            <input type="tel" placeholder="07XXXXXXXX" required />
+          </label>
+          <label>Barua Pepe
+            <input type="email" placeholder="jina@email.com" required />
+          </label>
+          <button type="submit">Sajili Mwalimu</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Atlas Secondary School. Haki zote zimehifadhiwa.</p>
+  </footer>
+</body>
+</html>
